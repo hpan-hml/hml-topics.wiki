@@ -39,11 +39,23 @@ Source code is available for the OxygenXML Maven Artifact `com.oxygenxml:oxygen:
 
 ### Notes
 
-#### OxygenXML - Preferences - Editor - Edit Modes - Author - Profiling - Conditional Text
+#### DITA `ditaval` and OxygenXML Preferences
 
-* Can be imported from a `ditaval` file
+[OxygenXML][oxygen], as a desktop application, provides a _user preferences_ field for specification of _conditional formatting_ values, in a manner as analogous to DITA `ditaval` definitions. Within a documentation project, a _conditional formatting_ definition may be applied such as to ensure that specific content will be specially _annotated_ or altogether _excluded_ from output documents.
+
+The _user preferences_ field for specifying _conditional formatting_ in [OxygenXML][oxygen] may be defined in a context either of a user's primary [OxygenXML][oxygen] installation, or in a context as would be specific to any single _project_ whose content is being edited in [OxygenXML][oxygen]. Once defined in [OxygenXML][oxygen], the _conditional formatting_ values may be applied in creation of new DITA document sections, such as when creating DITA `ditamap` and DITA `topic` documents.
+
+The _conditional formatting_ values can be configured within [OxygenXML][oxygen], in the application's _Options - Preferences_ window, under the configuration heading: _Editor - Edit Modes - Author - Profiling - Conditional Text_.
+
+The conditional formatting values can be imported from a `ditaval` file. Ideally, a `ditaval` file would serve to provide a platform-agnostic definition of the respective _conditional formatting_ values, such that the `ditaval` file may be shared across individual projects.
+
+Further notes about the conditional formatting values, in an abbreviated manner:
 * Can be applied for indexing within DITA documents, e.g. such as to develop a manner of a specialized index about AWS service components, associatively with references to document sections describing the respective AWS service components immediately available in [DITA 1.2][dita12]. The `String` description field may be applied as to provide a textual label
+
 * Provides a `String` description field for enumerated property values, such that the `String` description field is not  for each respective conditional processing value.
+
+* May be applied in a manner as analogous to the DocBook `remark` element.
+
 * See also: [DITA 1.2][dita12], section 2.1.3.6 _[Conditional processing (profiling)](http://docs.oasis-open.org/dita/v1.2/os/spec/archSpec/condproc.html)_
 
 [dita12]: http://dita.xml.org/node/3170
