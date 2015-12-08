@@ -50,9 +50,10 @@ The _conditional formatting_ values can be configured within [OxygenXML][oxygen]
 The conditional formatting values can be imported from a `ditaval` file. Ideally, a `ditaval` file would serve to provide a platform-agnostic definition of the respective _conditional formatting_ values, such that the `ditaval` file may be shared across individual projects.
 
 Further notes about the conditional formatting values, in an abbreviated manner:
-* Can be applied for indexing within DITA documents, e.g. such as to develop a manner of a specialized index about AWS service components, associatively with references to document sections describing the respective AWS service components immediately available in [DITA 1.2][dita12]. The `String` description field may be applied as to provide a textual label
 
-* Provides a `String` description field for enumerated property values, such that the `String` description field is not  for each respective conditional processing value.
+* Can be applied for indexing within DITA documents -- e.g. such as to develop a manner of a specialized _index_ about AWS _service components_, associatively with references to document sections describing the respective AWS service components 
+
+* Provides a `String` description field for enumerated property values, such that the `String` description field is not immediately available in [DITA 1.2][dita12]. The `String` description field may be applied as to provide a textual label for each respective conditional processing value.
 
 * May be applied in a manner as analogous to the DocBook `remark` element.
 
