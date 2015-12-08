@@ -51,9 +51,11 @@ The conditional formatting values can be imported from a `ditaval` file. Ideally
 
 Further notes about the conditional formatting values, in an abbreviated manner:
 
-* Can be applied for indexing within DITA documents -- e.g. such as to develop a manner of a specialized _index_ about AWS _service components_, associatively with references to document sections describing the respective AWS service components 
+* Provides an effective superclass of DITA `prop` and `revprop` elements
 
-* Provides a `String` description field for enumerated property values, such that the `String` description field is not immediately available in [DITA 1.2][dita12]. The `String` description field may be applied as to provide a textual label for each respective conditional processing value.
+* Provides a `String` description field for enumerated property values (i.e. values analogous to the `val` atribute of DITA `prop` and `revprop` elements), such that the `String` description field is not immediately available in [DITA 1.2][dita12]. The `String` description field may be applied as to provide a textual label for each respective conditional processing value. This `String` description field may be functionally emulated, in a cross-platform manner, by applying an `rdfs:label` attribute to each respective `ditaval` `prop` element -- however, such an extension might not be immediately recognized by [OxygenXML][oxygen]
+
+* Can be applied for indexing within DITA documents -- e.g. such as to develop a manner of a specialized _index_ about AWS _service components_, associatively with references to document sections describing the respective AWS service components 
 
 * May be applied in a manner as analogous to the DocBook `remark` element.
 
