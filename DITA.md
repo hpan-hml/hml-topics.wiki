@@ -26,7 +26,7 @@ Commercially licensed software products may be applied, in this project, if only
 
 ### Source Access
 
-Source code is available for the OxygenXML Maven Artifact `com.oxygenxml.oxygen:17.1.0`
+Source code is available for the OxygenXML Maven Artifact `com.oxygenxml:oxygen:17.1.0`
 
 ### Notes
 
