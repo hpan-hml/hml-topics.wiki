@@ -1,0 +1,1 @@
+This project will be applying the Darwin Information Typing Architecture (DITA) as a format for technical reference documentation. DITA may be applied for a purpose of developing topically focused documentation resources.
