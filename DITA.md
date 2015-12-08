@@ -1,12 +1,19 @@
 This project will be applying the Darwin Information Typing Architecture (DITA) as a format for technical reference documentation. DITA may be applied for a purpose of developing topically focused documentation resources.
 
-# DITA Versions
+# DITA Schema 
+
+## DITA Schema Versions
 
 This project will be applying [DITA 1.2][dita12]
 
-# DITA Schema 
+## DITA Schema Formats
 
-This project will be applying at least the Document Type Definition (DTD) schema for [DITA 1.2][dita12]
+This project will be applying at least the normative Document Type Definition (DTD) schema for [DITA 1.2][dita12]. The [DITA 1.2][dita12] schema is also available in a normative edition, in the XML Schema Definition (XSD) format. Both normative editions of the DITA 1.2 schema are referenced in the text, _[Darwin Information Typing Architecture (DITA) Version 1.2][dita12_html]_
+
+* [DITA 1.2 DTD (Zip archive)](http://docs.oasis-open.org/dita/v1.2/os/DITA1.2-dtds.zip)
+* [DITA 1.2 XSD (Zip archive)](http://docs.oasis-open.org/dita/v1.2/os/DITA1.2-xsds.zip) 
+
+Unofficial editions of the DITA schema may be available in RELAX NG XML (RNG) and RELAX NG Compact (RNC) schema formats.
 
 # DITA Tools
 
@@ -33,9 +40,11 @@ Source code is available for the OxygenXML Maven Artifact `com.oxygenxml:oxygen:
 #### OxygenXML - Preferences - Editor - Edit Modes - Author - Profiling - Conditional Text
 
 * Can be imported from a `ditaval` file
-* Can be applied for indexing within DITA documents, e.g. such as to develop a manner of a specialized index about AWS service components, associatively with references to document sections describing the respective AWS service components 
-* Provides a `String` description field for enumerated property values, such that the `String` description field is not immediately available in [DITA 1.2][dita12]. The `String` description field may be applied as to provide a textual label for each respective conditional processing value.
+* Can be applied for indexing within DITA documents, e.g. such as to develop a manner of a specialized index about AWS service components, associatively with references to document sections describing the respective AWS service components immediately available in [DITA 1.2][dita12]. The `String` description field may be applied as to provide a textual label
+* Provides a `String` description field for enumerated property values, such that the `String` description field is not  for each respective conditional processing value.
 * See also: [DITA 1.2][dita12], section 2.1.3.6 _[Conditional processing (profiling)](http://docs.oasis-open.org/dita/v1.2/os/spec/archSpec/condproc.html)_
 
 [dita12]: http://dita.xml.org/node/3170
+[dita12_html]: http://docs.oasis-open.org/dita/v1.2/spec/DITA1.2-spec.html
 [oxygen]: http://www.oxygenxml.com/
+[ixia_ditaval]:http://www.ixiasoft.com/en/products/dita-cms/documentation/4-1/dita-cms-user-guide-xmetal/profiling-and-conditional-processing/using-ditaval-files-conditional-processing/
