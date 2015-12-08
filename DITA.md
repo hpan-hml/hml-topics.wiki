@@ -39,7 +39,7 @@ Source code is available for the OxygenXML Maven Artifact `com.oxygenxml:oxygen:
 
 ### Notes
 
-#### DITA `ditaval` and OxygenXML Preferences
+#### Conditional Formatting with DITA `ditaval` and OxygenXML Preferences
 
 [OxygenXML][oxygen], as a desktop application, provides a _user preferences_ field for specification of _conditional formatting_ values, in a manner as analogous to DITA `ditaval` definitions. Within a documentation project, a _conditional formatting_ definition may be applied such as to ensure that specific content will be specially _annotated_ or altogether _excluded_ from output documents.
 
