@@ -1,4 +1,6 @@
-This project will be applying the Darwin Information Typing Architecture (DITA) as a format for technical reference documentation. DITA may be applied for a purpose of developing topically focused documentation resources.
+# Overview
+
+This project will be applying the Darwin Information Typing Architecture (DITA). DITA, as an XML schema, represents a format for technical reference documentation. DITA may be applied for a purpose of developing topically focused documentation resources.
 
 # DITA Schema 
 
