@@ -30,10 +30,12 @@ Source code is available for the OxygenXML Maven Artifact `com.oxygenxml.oxygen:
 
 ### Notes
 
-#### OxygenXML Preferences - Editor - Edit Modes - Author - Profiling - Conditional Text
+#### OxygenXML - Preferences - Editor - Edit Modes - Author - Profiling - Conditional Text
 
 * Can be imported from a `ditaval` file
-* Can be applied for indexing, e.g. onto the set of component services available of AWS
+* Can be applied for indexing within DITA documents, e.g. such as to develop a manner of a specialized index about AWS service components, associatively with references to document sections describing the respective AWS service components 
+* Provides a `String` description field for enumerated property values, such that the `String` description field is not immediately available in [DITA 1.2][dita12]. The `String` description field may be applied as to provide a textual label for each respective conditional processing value.
+* See also: [DITA 1.2][dita12], section 2.1.3.6 _[Conditional processing (profiling)](http://docs.oasis-open.org/dita/v1.2/os/spec/archSpec/condproc.html)_
 
 [dita12]: http://dita.xml.org/node/3170
 [oxygen]: http://www.oxygenxml.com/
