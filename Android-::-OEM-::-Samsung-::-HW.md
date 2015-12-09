@@ -25,5 +25,5 @@
 **Notes**
 * As Samsung being a company developing a role of an Android platform _Original Equipment Manufacturer_ (OEM), Samsung provides a notable extent of support for the individual Android appliance user
 * Functionally, Samsung distributes (1) _Over the Air_ (OTA) _OS updates_ for the baseline Android operating system, on individual Samsung appliance platforms -- so far as that the Android operating system is adapted by Samsung, as per OEM standards for Samsung customers. Samsung also provides (2) _firmware updates_ for individual Samsung appliance models. The firmware updates are available for individual installation from desktop personal computers, via the Samsung Kies platform.
-* As provided by the OEM to individual Samsung customers with Samsung devices running newer editions of the _baseline_ Android OS (e.g Android OS major version 5),  the Samsung Knox platform is included as a notable feature in newer Samsung distributions of the Android baseline OS.
+* As provided by the OEM to individual Samsung customers with Samsung devices running newer editions of the _baseline_ Android OS (e.g Android OS major version 5, tag name "Lollipop"),  the Samsung Knox platform is included as a notable feature in newer Samsung distributions of the Android baseline OS.
 
