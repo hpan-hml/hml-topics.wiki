@@ -17,6 +17,7 @@ The AwS _service mix_ may be presented as in categories as represented in the AW
 * EC2
 * EBS
 * S3
+    * Ed. Note: See _Sample_ projects in [AWS tooling for Eclipse IDE]
 * IAM
 * RDS
 * VPC
@@ -30,6 +31,7 @@ Ideally, a normative AWS domain model may be defined as in parallel to a normati
 ## Compute Services
 
 * [Elastic Compute Cloud (EC2)][aws.ec2]
+    * Ed. Note: EC2 _Spot Instances_ (Concept) - See _Sample_ projects in [AWS tooling for Eclipse IDE]
 * [EC2 Container Services (ECS)][aws.ecs]
 * [Elastic Beanstalk][aws.elasticbeanstalk]
 * [Lambda][aws.lambda]
@@ -67,6 +69,7 @@ Ideally, a normative AWS domain model may be defined as in parallel to a normati
 
 * [CloudWatch]
 * [CloudFormation]
+    * Ed. Note: See _Sample_ projects in [AWS tooling for Eclipse IDE]
 * [CloudTrail]
 * [Config]
 * [OpsWorks]
@@ -87,6 +90,7 @@ Ideally, a normative AWS domain model may be defined as in parallel to a normati
 * [Data Pipeline]
 * [Elasticsearch]
 * [Kinesis]
+    * Ed. Note: See _Sample_ projects in [AWS tooling for Eclipse IDE]
 
 ## Internet of Things (IoT) Services
 
@@ -107,7 +111,9 @@ Ideally, a normative AWS domain model may be defined as in parallel to a normati
 * [CloudSearch]
 * [Elastic Transcoder]
 * [Simple Email Service (SES)]
+    * Ed. Note: See _Sample_ projects in [AWS tooling for Eclipse IDE]
 * [(SQS)]
+    * Ed. Note: See _Sample_ projects in [AWS tooling for Eclipse IDE]
 * [(SWF)]
 
 ## Enterprise Application Services
