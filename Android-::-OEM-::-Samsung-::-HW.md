@@ -12,7 +12,9 @@
 6. **Upgrade firmware** (Samsung Kies)
 7. Normal Usage Resumes
 
-**Official documentation**
+**Duration:** Varies by availability of media for OTA OS upgrades, Android App updates, and appliance firmware upgrades.
+
+**Official Documentation**
 * _[How Do I Update the Firmware on my Tab 4](http://www.samsung.com/us/support/answer/ANS00032911/243627/)_ - Official Samsung (Android OEM) Support 
 
 **Departures from Official Documentation**
