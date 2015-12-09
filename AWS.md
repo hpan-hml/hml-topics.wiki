@@ -21,6 +21,12 @@ The AwS _service mix_ may be presented as in categories as represented in the AW
 * RDS
 * VPC
 
+**Ed. Note: AWS SDN Domain Model and LAN Domain Model - Theory and Prospective Applications:** Ancillary to this trivial _laundry list_, a manner of a _domain model_ may be developed across the AWS _service mix_, with a _model package_ defined for each individual _service component_ and AWS SDK procedures presented -- insofar as may be possible in a platform-neutral model -- as of individual _classes_, _attribues_, and _operations_ in each respective _package_. Such a _domain model_ may be developed using the Papyrus extensions for the Eclipse IDE, as principally an expression in UML abstract syntax. 
+
+In applications, a _domain model_ for AWS may serve as to provide a manner of normative structure for application components -- for instance, as may be developed in an application of the Eclipse Graphiti tools. Graphiti and Papryus are both projects of the Eclipse Modeling Framework (EMF) project.
+
+Ideally, a normative AWS domain model may be defined as in parallel to a normative LAN domain model, such that each respective domain model may be applied in a context of administrative tooling, if not moreover in a context of diagnostic and support applications, and such that each respective domain model's applications would interoperate consistently.
+
 ## Compute Services
 
 * [Elastic Compute Cloud (EC2)][aws.ec2]
