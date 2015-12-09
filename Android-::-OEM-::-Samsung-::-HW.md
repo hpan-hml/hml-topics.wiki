@@ -3,11 +3,14 @@
 ## Overview
 
 **Outline - Complete Update Procedure**
-* **Back up device** (ADB)
-* **Upgrade OS** (OTA OS Upgrade)
-* **Update Apps** for New OS (App stores may vary - Google Play, Samsung, Amazon.com, AppBrain, Fdroid) 
-* **Back up device** (ADB)
-* **Upgrade firmware** (Samsung Kies)
+
+1. Begin Appliance Update
+2. **_Back up device_** (ADB)
+3. **Upgrade OS** (OTA OS Upgrade)
+4. **Update Apps** for New OS (App stores may vary - Google Play, Samsung, Amazon.com, AppBrain, Fdroid) 
+5. **_Back up device_** (ADB)
+6. **Upgrade firmware** (Samsung Kies)
+7. Normal Usage Resumes
 
 **Official documentation**
 * _[How Do I Update the Firmware on my Tab 4](http://www.samsung.com/us/support/answer/ANS00032911/243627/)_ - Official Samsung (Android OEM) Support 
