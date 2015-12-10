@@ -34,6 +34,9 @@ Furthermore, the following _source code repositories_ publish content to the *[H
     * Considerations - Content Distribution
         * **_Static web site contents_** can be published to web servers - as well as _server-side software programs_ -- via compressed archive files, with or without additional features such as available of a Java `JAR` (PkZip) archive format or the [FreeBSD](./FreeBD) `pkgng` package archive format -- juxtaposed to the _publish by `git-push`_ methodology utilized in _[GitHub Pages][gh-pages]_ web sites
         * **_Content Distribution Services_** can be automated onto distinct _Web APIs_, furthermore -- such as available in a REST API for WordPress web logs, or as available with the Evernote web API, or as avaialble with the Modeshpe JCR implementation. With these respective content management system (CMS) services, _content distribution services_ may be provided as not only _**publish** content_ to the respective _third party service_ but moreover as to _**consume** content_ from the respective _third party service_
+* **Considerations - Modular Redistribution of Build Tools**
+    * Goal: Platform-agnostic ports structure, referring to the FreeBSD ports reference model
+    * Goal: Distribution of modular build system components as CORBA components, to be installed and activated  using [Cadena](http://cadena.projects.cis.ksu.edu/) (langauge-agnostic components, juxtasposed to OSGi _bundles_)
 
 [hml-gh-web]: http://hpan-hml.github.io/
 [hml-gh-site]: https://github.com/hpan-hml/hpan-hml.github.io
