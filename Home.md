@@ -7,6 +7,14 @@ Wiki at GitHub
 
 (**TBD** - ToC in page source file format; index of page source file formats supported for Wikis at GitHub)
 
+## Platforms
+
+* Android [OS]
+* FreeBSD [OS]
+* AWS [Cloud Service Network]
+* Web [Media Kind]
+* Virtualization - Host Level Virualization; Userspace Virtualization [Concept]
+
 ## Overview
 
 The Topic Repository (TR) [project][project] for the Hardpan Media Library (HML) shall serve as a primary _reference repository_ resource for HML projects. 
