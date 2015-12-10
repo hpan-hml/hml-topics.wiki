@@ -7,13 +7,17 @@ Wiki at GitHub
 
 (**TBD** - ToC in page source file format; index of page source file formats supported for Wikis at GitHub)
 
-## Platforms
+## Platforms Documentation
 
 * Android [OS]
 * FreeBSD [OS]
 * AWS [Cloud Service Network]
-* Web [Media Kind]
-* Virtualization - Host Level Virualization; Userspace Virtualization [Concept]
+
+## Conceptual Documentation
+
+* Web [Concept - Media Kind]
+* DITA [Concept - Media Kind]
+* Virtualization - Host Level Virualization; Userspace Virtualization [Concept - Computing]
 
 ## Overview
 
