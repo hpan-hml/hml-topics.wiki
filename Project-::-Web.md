@@ -22,7 +22,7 @@ Furthermore, the following _source code repositories_ publish content to the *[H
 * Multi-module source code repository: [github:projects/hpan-hml/hml-web-mngr-public][hml-gh-mngr]
 * Content is developed in [github:projects/hpan-hml/hml-web-mngr-public][hml-gh-mngr] (i.e. `hml-mngr`)
 * Content is published in [github:projects/hpan-hml/hpan-hml.github.io][hml-gh-site] (i.e. `hml-site`)
-* Procedures that can be automated with Apache Ant:
+* Procedures that can be automated with Ant:
     * _Publish_ files from `-mngr` to `-site` repository
     * _Update submodule_ for `-site` repository, within `-mngr` repository
     * _Publish_ files from _other HML source code repository_ (e.g. [github:projects/hpan-hml/hml-topics][hml-topics]) to `-site` repository, with or without intermediary `-mngr` repository
