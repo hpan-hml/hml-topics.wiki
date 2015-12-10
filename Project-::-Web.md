@@ -1,0 +1,22 @@
+# Project Synopsis: Hardpan Media Library - Web Presence
+
+## Hardpan Media Library [GitHub Group]
+
+**See also:** [github:groups/hpan-hml][hml-grp]
+
+## Hardpan Media Library @ GitHub [Site]
+
+The *[Hardpan Media Library @ GitHub][hml-gh-web]* web site is developed from a _baseline working set_ comprised of two distinct _source code repositories_.
+
+* [github:projects/hpan-hml/hpan-hml.github.io][hml-gh-site] 
+* [github:projects/hpan-hml/hml-web-mngr-public][hml-gh-mngr]
+
+Furthermore, the following _source code repositories_ publish content to the *[Hardpan Media Library @ GitHub][hml-gh-web]* web site
+
+* [github:projects/hpan-hml/hml-topics][hml-topics]
+
+[hml-gh-web]: http://hpan-hml.github.io/
+[hml-gh-site]: https://github.com/hpan-hml/hpan-hml.github.io
+[hml-gh-mngr]: https://github.com/hpan-hml/hml-web-mngr-public
+[hml-topics]: https://github.com/hpan-hml/hml-topics
+[hml-grp]: https://github.com/hpan-hml/
