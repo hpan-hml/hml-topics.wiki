@@ -12,7 +12,7 @@ Wiki at GitHub
 ### Platforms Documentation
 
 * Android [OS]
-* FreeBSD [OS]
+* [FreeBSD](./FreeBSD) [OS]
 * [AWS](./AWS) [Cloud Service Network]
 
 ### Conceptual Documentation
