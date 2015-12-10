@@ -5,7 +5,7 @@ Wiki at GitHub
 
 ## Table of Contents 
 
-**(TBD - ToC in Markdown; Wiki source file format)**
+(**TBD** - ToC in page source file format; index of page source file formats supported for Wikis at GitHub)
 
 ## Overview
 
