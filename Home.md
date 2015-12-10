@@ -11,12 +11,12 @@ Wiki at GitHub
 
 * Android [OS]
 * FreeBSD [OS]
-* AWS [Cloud Service Network]
+* [AWS](./AWS) [Cloud Service Network]
 
 ## Conceptual Documentation
 
 * Web [Concept - Media Kind]
-* DITA [Concept - Media Kind]
+* [DITA](./DITA) [Concept - Media Kind]
 * Virtualization - Host Level Virualization; Userspace Virtualization [Concept - Computing]
 
 ## Overview
