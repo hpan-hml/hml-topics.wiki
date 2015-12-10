@@ -37,7 +37,7 @@ Furthermore, the following _source code repositories_ publish content to the *[H
 * **Considerations - Modular Redistribution of Build Tools**
     * Goal: Platform-agnostic ports structure, referring to the _FreeBSD ports_ reference model
     * Goal: Distribution of modular build system components as CORBA components, to be installed and activated  using [Cadena](http://cadena.projects.cis.ksu.edu/) (language-agnostic components, juxtaposed to OSGi _bundles_)
-    * Goal: Develop _Thesis Concept_, **Automation for Component Dependency Management, Component Package Compilation, and Component Package Distribution**, contexts: Maven and Ant as integrated _build automation tools_; Maven as a _dependency management_ tool, realized in Java; logical model for software _ports_ components, referring to the _FreeBSD ports_ reference model; extension onto ASDF (Common Lisp); extension onto site-local issue tracking systems; application of TI Labs JADE (FIPA Agents architecture); integration onto RDF (Granite MIS)
+    * Goal: Develop _Thesis Concept_, **Automation for Component Dependency Management, Component Package Compilation, and Component Package Distribution**, contexts: Maven and Ant as integrated _build automation tools_; Maven as a _dependency management_ tool, realized in Java; logical model for software _ports_ components, referring to the _FreeBSD ports_ reference model; extension onto ASDF (Common Lisp); extension onto site-local issue tracking systems; application of TI Labs JADE (FIPA Agents architecture); integration onto RDF (Granite MIS); extension for automation of profiling-mode software distribution and automated activation of profiling tools, cf. Eclipse TPTP ([TPTP projects][tptp.p], [TPTP source code][tptp.src]), Eclipse LTP ([LTP projects][ltp.p], [LTP source code][ltp.src]), [Crochet][crochet.src] (Kernel, OS Build automation - FreeBSD as an embedded computing OS - cf. also OS image distribution, image files and PXE/Netboot services), BSD DTrace ([DTrace on FreeBSD][dtrace.freebsd] - cf. also FTDI, JTAG debugging channels for installatiopns of FreeBSD onto embedded digital microcircuit boards, OpenSPARC microcontroller design and licensing)
 
 [hml-gh-web]: http://hpan-hml.github.io/
 [hml-gh-site]: https://github.com/hpan-hml/hpan-hml.github.io
@@ -46,3 +46,9 @@ Furthermore, the following _source code repositories_ publish content to the *[H
 [hml-grp]: https://github.com/hpan-hml/
 [gh-pages]: https://pages.github.com/
 [html-topics.wiki]: https://github.com/hpan-hml/hml-topics/wiki/
+[tptp.p]: http://wiki.eclipse.org/index.php/TPTP
+[tptp.src]: http://git.eclipse.org/c/tptp/org.eclipse.tptp.platform.git/tree/
+[ltp.p]: http://wiki.eclipse.org/Linux_Tools_Project/User_Guides
+[ltp.src]: http://git.eclipse.org/c/linuxtools/org.eclipse.linuxtools.eclipse-build.git/tree/
+[crochet.src]: https://github.com/freebsd/crochet
+[dtrace.freebsd]: https://wiki.freebsd.org/DTrace
