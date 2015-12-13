@@ -5,9 +5,10 @@ Wiki at GitHub
 
 ## Tables of Contents 
 
-### Project Documentation
+### Projects Documentation
 
-* [Project Synopsis: Hardpan Media Library - Web Presence](./Project-::-Web)
+* [Hardpan Media Library - Web Presence - Project Synopsis](./Project-::-Web)
+* [Gristery](./Project-::-Gristery)
 
 ### Platforms Documentation
 
